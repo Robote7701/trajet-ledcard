@@ -53,11 +53,16 @@ Toucher un trajet ouvre l'historique de son temps, ou **lance l'itinéraire dans
 ## 📦 Installation
 
 ### Avec HACS (recommandé)
-Cliquez sur le bouton **Ouvrir dans HACS** ci-dessus, ou :
-1. HACS → menu **⋮** → **Dépôts personnalisés**.
-2. URL : `https://github.com/robote7701/trajet-ledcard`, catégorie **Dashboard** (ou *Lovelace*).
-3. Cherchez **Trajet LED Card** → **Télécharger**.
-4. Rechargez la page (Ctrl+Maj+R). Dans l'app : *Paramètres → Réinitialiser le cache du frontend*.
+La carte fait partie de la liste par défaut de HACS :
+1. Ouvrez **HACS** et cherchez **Trajet LED Card** (ou cliquez sur le bouton **Ouvrir dans HACS** ci-dessus).
+2. **Télécharger**.
+3. Rechargez la page (Ctrl+Maj+R). Dans l'app : *Paramètres → Réinitialiser le cache du frontend*.
+
+<details>
+<summary>La carte n'apparaît pas dans la recherche ?</summary>
+
+Ajoutez-la en dépôt personnalisé : HACS → menu **⋮** → **Dépôts personnalisés**, URL `https://github.com/robote7701/trajet-ledcard`, catégorie **Dashboard** (ou *Lovelace*), puis téléchargez-la.
+</details>
 
 ### À la main
 1. Copiez `trajet-ledcard.js` dans `/config/www/`.
@@ -131,7 +136,7 @@ One **travel time sensor in minutes** per route — **Waze Travel Time** (built-
 State of the route sensor (minutes); attributes `route`, `distance` and `attribution` when available; `normal` sensor or number for the delay. 🟢 `FLOWING` below `slow_after` · 🟠 `SLOW +X` · 🔴 `JAM +X` from `jam_after`. Tap a route to open its history, or set `tap_action: waze` / `google_maps` to start navigation (long press then opens the history); each route can set its own `destination` (zone, `lat,lon` or address). Labels follow the Home Assistant language (French or English).
 
 ### Install
-HACS → **⋮** → **Custom repositories** → `https://github.com/robote7701/trajet-ledcard`, category **Dashboard** → download **Trajet LED Card**, then reload the page. Manual: copy `trajet-ledcard.js` to `/config/www/` and add `/local/trajet-ledcard.js` as a *JavaScript module* resource.
+Search for **Trajet LED Card** in HACS → **Download**, then reload the page. Not showing up? Add it as a custom repository: HACS → **⋮** → **Custom repositories** → `https://github.com/robote7701/trajet-ledcard`, category **Dashboard**. Manual: copy `trajet-ledcard.js` to `/config/www/` and add `/local/trajet-ledcard.js` as a *JavaScript module* resource.
 
 ### Config
 ```yaml
